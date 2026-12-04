@@ -71,8 +71,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/gnustep/libs-base/archive/refs/tags/base-1_31_1.tar.gz",
-                    "sha256": "612e4415efc486c9e7017b00b28b0e122dc739d29b8e5d57ce79bf1a86a9862b",
+                    "url": "https://github.com/gnustep/libs-base/archive/refs/tags/base-1_32_0.tar.gz",
+                    "sha256": "01a2748b297971ae662decf8244913db339d6d396e0ad6e177e4aa80134059cc",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 9105,
@@ -179,8 +179,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "sha256": "8209ff9a7194787a156a6b0e2701ab6b0c6c5b1848d05949cf5fcb6ebe20a305",
-                    "url": "https://codeberg.org/valos/Komikku/archive/v51.5.0.tar.gz"
+                    "sha256": "dd6dc2fadf1c7a5f979398d5239bd75686053983bcf0c50947cb1fab7a44e731",
+                    "url": "https://codeberg.org/valos/Komikku/archive/v51.6.0.tar.gz"
                 }
             ]
         }
