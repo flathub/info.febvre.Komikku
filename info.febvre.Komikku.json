@@ -179,8 +179,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "sha256": "dd6dc2fadf1c7a5f979398d5239bd75686053983bcf0c50947cb1fab7a44e731",
-                    "url": "https://codeberg.org/valos/Komikku/archive/v51.6.0.tar.gz"
+                    "sha256": "f673f03dad4437edc896cabd08d26021a268aeabfaa5e4ec78a306fa48522cbe",
+                    "url": "https://codeberg.org/valos/Komikku/archive/v51.7.0.tar.gz"
                 }
             ]
         }
