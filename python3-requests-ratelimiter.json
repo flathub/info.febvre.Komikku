@@ -1,0 +1,19 @@
+{
+    "name": "python3-requests-ratelimiter",
+    "buildsystem": "simple",
+    "build-commands": [
+        "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"requests-ratelimiter\" --no-build-isolation"
+    ],
+    "sources": [
+        {
+            "type": "file",
+            "url": "https://files.pythonhosted.org/packages/2a/f4/e9578fda403716a52e728896151f15013da735a05f52184eeaf2167445e0/pyrate_limiter-4.6.0-py3-none-any.whl",
+            "sha256": "d8275519d0c8466c6fec956d804d893355afce23ffeec2b21c88b8c9930941a6"
+        },
+        {
+            "type": "file",
+            "url": "https://files.pythonhosted.org/packages/f1/87/c94855590fde39c87cf671d242e555984d93e76d2029a6a3ad3a67a072ad/requests_ratelimiter-0.10.0-py3-none-any.whl",
+            "sha256": "79a3e44c13de8d72705512696b44b94265bd96d997580c73e480373814af228e"
+        }
+    ]
+}

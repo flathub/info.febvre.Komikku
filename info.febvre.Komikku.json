@@ -29,6 +29,7 @@
         "python3-beautifulsoup4.json",
         "python3-brotli.json",
         "python3-requests.json",
+        "python3-requests-ratelimiter.json",
         "python3-curl_cffi.json",
         "python3-ebooklib.json",
         "python3-pypdf.json",
@@ -179,8 +180,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://codeberg.org/valos/Komikku/archive/v51.8.0.tar.gz",
-                    "sha256": "2cfb158636dfb4895e91245c1e39819fb5b76fe29408b972a457a4d386428917"
+                    "url": "https://codeberg.org/valos/Komikku/archive/v51.9.0.tar.gz",
+                    "sha256": "059ff01eb70e79c9dc433b1efcf3208bf0db36bf183a4e4cb39f7a46fee09133"
                 }
             ]
         }
